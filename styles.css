@@ -1,0 +1,69 @@
+/* Estilos básicos */
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.5;
+  color: #333;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+/* Encabezado */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+#titulo {
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+/* contador */
+.contador {
+  text-align: center;
+  color: rgb(14, 176, 117);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  
+}
+
+/* Botones */
+.miBoton {
+  text-align: center;
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  /*margin-left: 10px;*/
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.miBoton:hover {
+  background: #2980b9;
+}
+/* Imagen */
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  
+}
+/* Enlace */
+a {
+  color: #3498db;
+  text-decoration: none;
+  
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Color especial para el contador en 10 */
+.diez {
+    color: red;
+}
